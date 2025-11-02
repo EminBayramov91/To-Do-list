@@ -1,0 +1,11 @@
+.list {
+    list-style: none;
+    padding: 0;
+    margin-top: 16px;
+}
+
+.empty {
+    text-align: center;
+    color: #ccc;
+    margin-top: 20px;
+}
